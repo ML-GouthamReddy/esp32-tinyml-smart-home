@@ -1,0 +1,58 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+__MACOSX/
+
+# Project archive
+/Archive.zip
+Report.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset - exclude raw data, retain README
+/Dataset/*
+!/Dataset/README.md
+
+# Audio recordings
+*.wav
+*.mp3
+*.flac
+*.m4a
+
+# Training checkpoints and generated artifacts
+*.h5
+*.keras
+*.ckpt
+checkpoints/
+logs/
+runs/
+wandb/
+
+# PlatformIO / ESP-IDF generated files
+firmware/.pio/
+firmware/build/
+firmware/sdkconfig
+firmware/sdkconfig.old
+firmware/managed_components/
+
+# IDE
+.vscode/
+.idea/
+
+# Compiled firmware
+*.elf
+*.bin
+*.map
+*.o
+*.a
